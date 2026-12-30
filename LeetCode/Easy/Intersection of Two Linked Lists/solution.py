@@ -8,6 +8,12 @@ class Solution(object):
         a=headA
         b=headB
         while a is not b:
-            a=a.next if a else headB#remeber syntax 
-            b=b.next if b else headA
+            if a:
+                a=a.next 
+            else: 
+                a=headB
+            if b:
+                b=b.next
+            else:
+                b=headA
         return a

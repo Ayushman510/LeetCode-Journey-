@@ -7,12 +7,12 @@
 | **Language** | python |
 | **Solved On** | December 30, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/intersection-of-two-linked-lists/) |
-| **Runtime** | 257 ms |
+| **Runtime** | 251 ms |
 | **Memory** | 66.7 MB |
 
 ## Approach
 
-remember new syntax on the way of learning-//-count the number of steps from the given constraints 
+another method of the same question with improved time complexity.
 
 ## Problem Description
 

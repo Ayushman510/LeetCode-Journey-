@@ -19,3 +19,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Intersection of Two Linked Lists](./LeetCode/Easy/Intersection%20of%20Two%20Linked%20Lists) - *Easy*
+
+## Stack
+- [Remove All Adjacent Duplicates In String](./LeetCode/Easy/Remove%20All%20Adjacent%20Duplicates%20In%20String) - *Easy*
